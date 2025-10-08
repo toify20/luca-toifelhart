@@ -5,7 +5,7 @@ public class Student {
     private char gender;
 
     public Student() {
-        this("Walter", 70f, 170, 'm');
+        this("Maria", 70f, 170, 'm');
     }
 
     public Student(String name, float kg, int cm, char gender) {

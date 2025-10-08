@@ -1,0 +1,78 @@
+#BlueJ package file
+<<<<<<< HEAD
+editor.fx.0.height=737
+editor.fx.0.width=814
+editor.fx.0.x=360
+editor.fx.0.y=26
+objectbench.height=65
+objectbench.width=920
+package.divider.horizontal=0.6
+package.divider.vertical=0.9224283305227657
+package.editor.height=868
+package.editor.width=824
+=======
+dependency1.from=StudentTest
+dependency1.to=Student
+dependency1.type=UsesDependency
+editor.fx.0.height=1048
+editor.fx.0.width=1920
+editor.fx.0.x=0
+editor.fx.0.y=32
+objectbench.height=98
+objectbench.width=936
+package.divider.horizontal=0.6
+package.divider.vertical=0.8891235480464625
+package.editor.height=835
+package.editor.width=838
+>>>>>>> c219e7c783112ce3379e64c9bb742aa29c131781
+package.editor.x=0
+package.editor.y=32
+package.frame.height=1048
+package.frame.width=960
+<<<<<<< HEAD
+package.numDependencies=0
+=======
+package.numDependencies=1
+>>>>>>> c219e7c783112ce3379e64c9bb742aa29c131781
+package.numTargets=2
+package.showExtends=true
+package.showUses=true
+project.charset=UTF-8
+readme.height=60
+readme.name=@README
+readme.width=49
+readme.x=10
+readme.y=10
+<<<<<<< HEAD
+target1.height=180
+target1.name=StudentTest
+target1.showInterface=false
+target1.type=UnitTestTargetJunit5
+target1.width=200
+target1.x=50
+target1.y=60
+target2.association=StudentTest
+target2.height=180
+target2.name=Student
+target2.showInterface=false
+target2.type=ClassTarget
+target2.width=200
+target2.x=20
+target2.y=90
+=======
+target1.height=70
+target1.name=StudentTest
+target1.showInterface=false
+target1.type=UnitTestTargetJunit5
+target1.width=120
+target1.x=310
+target1.y=150
+target2.association=StudentTest
+target2.height=70
+target2.name=Student
+target2.showInterface=false
+target2.type=ClassTarget
+target2.width=120
+target2.x=280
+target2.y=180
+>>>>>>> c219e7c783112ce3379e64c9bb742aa29c131781
