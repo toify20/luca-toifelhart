@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Auto
+comment1.params=eigengewicht
+comment1.target=Auto(int)
+comment2.params=p
+comment2.target=void\ einsteigen(Person)
+comment3.params=p\ pl
+comment3.target=void\ einsteigen(Person,\ Auto.Platz)
+comment4.params=p
+comment4.target=void\ aussteigen(Person)
+comment5.params=pl
+comment5.target=Person\ aussteigen(Auto.Platz)
+comment6.params=p
+comment6.target=boolean\ istAnBord(Person)
+comment7.params=
+comment7.target=int\ getEigengewicht()
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

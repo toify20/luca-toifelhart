@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=AutoTest
+comment1.params=
+comment1.target=void\ setup()
+comment10.params=
+comment10.target=void\ nullArgumente_wirftIllegalArgument()
+comment11.params=
+comment11.target=void\ toString_nichtNullUndKorrekt()
+comment2.params=
+comment2.target=void\ fahrerBelegen_ok()
+comment3.params=
+comment3.target=void\ beifahrerDoppelt_wirftFehler()
+comment4.params=
+comment4.target=void\ gleichePersonZweimal_wirftFehler()
+comment5.params=
+comment5.target=void\ einsteigenNaechsterFreierPlatz_reihenfolgeFahrer_Beifahrer_Rueckbank()
+comment6.params=
+comment6.target=void\ autoVoll_wirftFehler()
+comment7.params=
+comment7.target=void\ aussteigenNachPerson_entferntPerson()
+comment8.params=
+comment8.target=void\ aussteigenNachPlatz_gibtRichtigePersonZurueck()
+comment9.params=
+comment9.target=void\ aussteigenLeererSitz_wirftFehler()
+numComments=12
